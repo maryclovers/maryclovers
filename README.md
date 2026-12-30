@@ -1,4 +1,4 @@
-## Clovers (Mary) Akitoye
+## Clovers Akitoye
 
 Pharmacist (BPharm) completing an MSc in AI for Healthcare at the University of Hull. I build machine learning and language model tools for healthcare and pharmaceutical quality, and I test them the way a pharmacist checks a prescription before it reaches a patient: with controls, honest metrics and a clear reason for every decision.
 
